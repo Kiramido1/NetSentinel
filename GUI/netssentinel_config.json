@@ -1,0 +1,12 @@
+{
+    "last_com_port": "COM4",
+    "baud_rate": 115200,
+    "theme": "dark",
+    "auto_connect": false,
+    "log_file_path": "./logs",
+    "max_log_entries": 1000,
+    "enable_sound_alerts": true,
+    "window_width": 1536,
+    "window_height": 841,
+    "enable_stats": true
+}
